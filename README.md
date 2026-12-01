@@ -118,19 +118,6 @@ Na MetaMask, adicione a rede `http://127.0.0.1:8545` (chain id 31337) e importe 
 
 > A carteira que fez o deploy é **isenta de taxa**. Para mostrar a taxa no vídeo, envie CAJU para uma terceira conta e transfira **a partir dela**.
 
----
-
-## Roteiro do vídeo (≤ 5 min)
-
-1. **(0:00)** Problema e ideia: cashback do comércio local em token.
-2. **(0:30)** Contrato no VS Code: herança OpenZeppelin, `constructor`, `mapping`s, `require`, `_update` (taxa + blacklist).
-3. **(1:15)** `npm test` mostrando os 24 testes passando.
-4. **(1:40)** Etherscan: contrato verificado, hash do deploy.
-5. **(2:00)** Frontend: conectar MetaMask, saldo, adicionar token à MetaMask.
-6. **(2:30)** Painel da loja: compra de R$ 200 → cliente recebe 10 CAJU.
-7. **(3:00)** Na conta do cliente: transferir (mostrar prévia da taxa de 1%), staking com rendimento ao vivo, resgatar benefício (supply diminui).
-8. **(4:00)** Admin: bloquear carteira (transferência falha), pausar e retomar.
-9. **(4:40)** Encerramento: gas e próximos passos.
 
 ## Licença
 MIT
